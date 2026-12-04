@@ -49,7 +49,7 @@ resource "aws_ecs_service" "kotlin-sandbox-app" {
   name            = "kotlin-sandbox-service"
   cluster         = aws_ecs_cluster.main.id
   task_definition = aws_ecs_task_definition.kotlin-sandbox-app.arn
-  desired_count   = 1
+  desired_count   = 0
   launch_type     = "FARGATE"
 
   network_configuration {
