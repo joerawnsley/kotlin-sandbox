@@ -20,7 +20,7 @@ resource "aws_iam_role" "github_actions" {
         }
         StringLike = {
           # Restricts this role strictly to your repository
-          "token.actions.githubusercontent.com:sub" = "repo:joerawnsley/kotlin-sandbox:*"
+          "token.actions.githubusercontent.com:sub" = "repo:joerawnsley@240704355/kotlin-sandbox@1483676755:*"
         }
       }
     }]
