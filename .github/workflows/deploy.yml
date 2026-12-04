@@ -29,12 +29,7 @@ jobs:
         uses: aws-actions/configure-aws-credentials@v4
         with:
           aws-region: ${{ env.AWS_REGION }}
-          # Option 1 (Recommended): Use an IAM Role via GitHub OIDC
           role-to-assume: ${{ secrets.AWS_ROLE_ARN }}
-          # Option 2: If using static IAM access keys instead, delete 'role-to-assume' above
-          # (and the 'permissions' block) and uncomment these two lines:
-          # aws-access-key-id: ${{ secrets.AWS_ACCESS_KEY_ID }}
-          # aws-secret-access-key: ${{ secrets.AWS_SECRET_ACCESS_KEY }}
 
       - name: Login to Amazon ECR
         id: login-ecr
